@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Register{% endblock %}
+{% block content %}
+<div>
+
+    <h1>Create your account</h1>
+    <p>Start recording your sales and expenses</p>
+
+<div class="form-floating mb-3">
+  <input type="full_name" class="form-control" id="fullName" placeholder="Full Name" required>
+  <label for="fullName">Full Name</label>
+</div>
+<div class="form-floating">
+  <input type="tel" class="form-control" id="phone" placeholder="Phone number" required>
+  <label for="phone">Phone number</label>
+</div>
+<div class="form-floating mb-3">
+  <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+  <label for="floatingInput">Email address</label>
+</div>
+<div class="form-floating">
+  <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+  <label for="floatingPassword">Password</label>
+</div>
+
+<button type="submit" class="btn btn-success mt-3">Register</button>
+</div>
+
+{% endblock %}
